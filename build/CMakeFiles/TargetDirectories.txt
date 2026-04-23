@@ -1,0 +1,3 @@
+/Users/leonardo/Courses/CS576/Final Project/build/CMakeFiles/multimedia_segmenter.dir
+/Users/leonardo/Courses/CS576/Final Project/build/CMakeFiles/edit_cache.dir
+/Users/leonardo/Courses/CS576/Final Project/build/CMakeFiles/rebuild_cache.dir

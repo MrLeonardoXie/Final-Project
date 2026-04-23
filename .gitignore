@@ -1,0 +1,19 @@
+.DS_Store
+
+# Local/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large source video media
+data/raw/videos/
+videos_with_ads-*.zip
+*.mp4
+
+# Runtime logs
+*.log

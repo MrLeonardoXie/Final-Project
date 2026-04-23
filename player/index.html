@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multimodal Segmentation Player</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">CSCI 576 Multimedia Project</p>
+        <h1>Multimodal Video Segmentation Demo</h1>
+        <p class="lede">Offline content map generation with interactive skipping for long-form video.</p>
+      </div>
+      <div class="selectors">
+        <label>
+          <span>Video</span>
+          <select id="videoSelect"></select>
+        </label>
+        <label>
+          <span>Metadata</span>
+          <select id="metadataSelect">
+            <option value="prediction">Prediction</option>
+            <option value="ground_truth">Ground Truth</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="viewer card">
+        <video id="player" controls preload="auto"></video>
+        <div class="transport">
+          <button id="skipAdButton" type="button">Skip Current Ad</button>
+          <button id="nextSegmentButton" type="button">Next Segment</button>
+          <label class="toggle">
+            <input type="checkbox" id="contentOnlyToggle">
+            <span>Content Only</span>
+          </label>
+        </div>
+        <div class="statusbar">
+          <div>
+            <span class="label">Current Segment</span>
+            <strong id="currentSegmentLabel">-</strong>
+          </div>
+          <div>
+            <span class="label">Range</span>
+            <strong id="currentSegmentRange">-</strong>
+          </div>
+        </div>
+        <div id="timeline" class="timeline"></div>
+      </section>
+
+      <aside class="panel card">
+        <div class="panel-header">
+          <h2>Segment Control Panel</h2>
+          <p id="summaryText">Loading...</p>
+        </div>
+        <div id="segmentList" class="segment-list"></div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

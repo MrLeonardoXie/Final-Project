@@ -1,0 +1,65 @@
+{
+  "per_video" : [
+    {
+      "recall" : 0.949438202247191,
+      "f1" : 0.9467787114845938,
+      "ad_duration_error_seconds" : 0.2760000000000673,
+      "ad_iou" : 0.89782059716062257,
+      "precision" : 0.94413407821229045,
+      "video_id" : "test_001",
+      "accuracy" : 0.98697738176833449,
+      "average_boundary_error_seconds" : 3.2099999999999915
+    },
+    {
+      "recall" : 0.85999999999999999,
+      "f1" : 0.8896551724137931,
+      "ad_duration_error_seconds" : 10.524645714893211,
+      "ad_iou" : 0.80836598619190958,
+      "precision" : 0.92142857142857137,
+      "video_id" : "test_002",
+      "accuracy" : 0.97631384159881573,
+      "average_boundary_error_seconds" : 5.1216992835492663
+    },
+    {
+      "recall" : 0.93010752688172038,
+      "f1" : 0.92513368983957223,
+      "ad_duration_error_seconds" : 0.79841019907570399,
+      "ad_iou" : 0.86407504170673788,
+      "precision" : 0.92021276595744683,
+      "video_id" : "test_003",
+      "accuracy" : 0.98467432950191569,
+      "average_boundary_error_seconds" : 4.5304114708512673
+    },
+    {
+      "recall" : 0.9779411764705882,
+      "f1" : 0.96376811594202905,
+      "ad_duration_error_seconds" : 4.0719999999999459,
+      "ad_iou" : 0.92392918650945743,
+      "precision" : 0.94999999999999996,
+      "video_id" : "test_004",
+      "accuracy" : 0.9948347107438017,
+      "average_boundary_error_seconds" : 1.8183333333333564
+    },
+    {
+      "recall" : 0.94285714285714284,
+      "f1" : 0.90410958904109595,
+      "ad_duration_error_seconds" : 8.7670000000001096,
+      "ad_iou" : 0.82577013083271655,
+      "precision" : 0.86842105263157898,
+      "video_id" : "test_005",
+      "accuracy" : 0.98521126760563382,
+      "average_boundary_error_seconds" : 3.4868333333333132
+    }
+  ],
+  "model_version" : "rich_centroid_multimodal_v5",
+  "window_seconds" : 1,
+  "summary" : {
+    "recall" : 0.93206880969132855,
+    "f1" : 0.92588905574421676,
+    "ad_duration_error_seconds" : 4.8876111827938074,
+    "ad_iou" : 0.8639921884802888,
+    "precision" : 0.9208392936459775,
+    "accuracy" : 0.98560230624370038,
+    "average_boundary_error_seconds" : 3.6334554842134388
+  }
+}

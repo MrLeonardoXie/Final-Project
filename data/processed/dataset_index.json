@@ -1,0 +1,46 @@
+{
+  "dataset_name" : "csci_576_multimodal_segmentation",
+  "window_recommendation_seconds" : 1,
+  "videos" : [
+    {
+      "normalized_label_file" : "data\/processed\/normalized_labels\/test_001.json",
+      "video_path" : "data\/raw\/videos\/test_001.mp4",
+      "source_video" : "test_001.mp4",
+      "duration_seconds" : 1458.6030000000001,
+      "raw_label_file" : "data\/raw\/labels\/test_001.json",
+      "video_id" : "test_001"
+    },
+    {
+      "normalized_label_file" : "data\/processed\/normalized_labels\/test_002.json",
+      "video_path" : "data\/raw\/videos\/test_002.mp4",
+      "source_video" : "test_002.mp4",
+      "duration_seconds" : 1350.6400000000001,
+      "raw_label_file" : "data\/raw\/labels\/test_002.json",
+      "video_id" : "test_002"
+    },
+    {
+      "normalized_label_file" : "data\/processed\/normalized_labels\/test_003.json",
+      "video_path" : "data\/raw\/videos\/test_003.mp4",
+      "source_video" : "test_003.mp4",
+      "duration_seconds" : 1826.6569999999999,
+      "raw_label_file" : "data\/raw\/labels\/test_003.json",
+      "video_id" : "test_003"
+    },
+    {
+      "normalized_label_file" : "data\/processed\/normalized_labels\/test_004.json",
+      "video_path" : "data\/raw\/videos\/test_004.mp4",
+      "source_video" : "test_004.mp4",
+      "duration_seconds" : 1935.971,
+      "raw_label_file" : "data\/raw\/labels\/test_004.json",
+      "video_id" : "test_004"
+    },
+    {
+      "normalized_label_file" : "data\/processed\/normalized_labels\/test_005.json",
+      "video_path" : "data\/raw\/videos\/test_005.mp4",
+      "source_video" : "test_005.mp4",
+      "duration_seconds" : 1419.8230000000001,
+      "raw_label_file" : "data\/raw\/labels\/test_005.json",
+      "video_id" : "test_005"
+    }
+  ]
+}

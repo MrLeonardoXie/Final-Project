@@ -1,0 +1,53 @@
+{
+  "video_id" : "test_002",
+  "source_video" : "test_002.mp4",
+  "segments" : [
+    {
+      "label" : "content",
+      "end" : 270.68599999999998,
+      "confidence" : 1,
+      "start" : 0
+    },
+    {
+      "label" : "ad",
+      "end" : 330.733,
+      "confidence" : 1,
+      "start" : 270.68599999999998
+    },
+    {
+      "label" : "content",
+      "end" : 678.60299999999995,
+      "confidence" : 1,
+      "start" : 330.733
+    },
+    {
+      "label" : "ad",
+      "end" : 708.69600000000003,
+      "confidence" : 1,
+      "start" : 678.60299999999995
+    },
+    {
+      "label" : "content",
+      "end" : 1115.249,
+      "confidence" : 1,
+      "start" : 708.69600000000003
+    },
+    {
+      "label" : "ad",
+      "end" : 1175.365,
+      "confidence" : 1,
+      "start" : 1115.249
+    },
+    {
+      "label" : "content",
+      "end" : 1350.6110000000001,
+      "confidence" : 1,
+      "start" : 1175.365
+    }
+  ],
+  "resolution" : {
+    "width" : 640,
+    "height" : 360
+  },
+  "duration_seconds" : 1350.6400000000001
+}

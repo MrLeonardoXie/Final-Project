@@ -1,0 +1,45 @@
+{
+  "default_metadata_source" : "prediction",
+  "videos" : [
+    {
+      "prediction_path" : "..\/data\/processed\/predictions\/test_001_prediction.json",
+      "id" : "test_001",
+      "ground_truth_path" : "..\/data\/processed\/normalized_labels\/test_001.json",
+      "title" : "test_001",
+      "duration_seconds" : 1458.6030000000001,
+      "video_path" : "..\/data\/raw\/videos\/test_001.mp4"
+    },
+    {
+      "prediction_path" : "..\/data\/processed\/predictions\/test_002_prediction.json",
+      "id" : "test_002",
+      "ground_truth_path" : "..\/data\/processed\/normalized_labels\/test_002.json",
+      "title" : "test_002",
+      "duration_seconds" : 1350.6400000000001,
+      "video_path" : "..\/data\/raw\/videos\/test_002.mp4"
+    },
+    {
+      "prediction_path" : "..\/data\/processed\/predictions\/test_003_prediction.json",
+      "id" : "test_003",
+      "ground_truth_path" : "..\/data\/processed\/normalized_labels\/test_003.json",
+      "title" : "test_003",
+      "duration_seconds" : 1826.6569999999999,
+      "video_path" : "..\/data\/raw\/videos\/test_003.mp4"
+    },
+    {
+      "prediction_path" : "..\/data\/processed\/predictions\/test_004_prediction.json",
+      "id" : "test_004",
+      "ground_truth_path" : "..\/data\/processed\/normalized_labels\/test_004.json",
+      "title" : "test_004",
+      "duration_seconds" : 1935.971,
+      "video_path" : "..\/data\/raw\/videos\/test_004.mp4"
+    },
+    {
+      "prediction_path" : "..\/data\/processed\/predictions\/test_005_prediction.json",
+      "id" : "test_005",
+      "ground_truth_path" : "..\/data\/processed\/normalized_labels\/test_005.json",
+      "title" : "test_005",
+      "duration_seconds" : 1419.8230000000001,
+      "video_path" : "..\/data\/raw\/videos\/test_005.mp4"
+    }
+  ]
+}
