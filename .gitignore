@@ -10,6 +10,14 @@
 __pycache__/
 *.py[cod]
 
+# CMake/native build outputs
+build/
+cmake-build-*/
+compile_commands.json
+*.o
+*.o.d
+*.dSYM/
+
 # Large source video media
 data/raw/videos/
 videos_with_ads-*.zip

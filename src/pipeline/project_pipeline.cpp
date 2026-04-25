@@ -459,7 +459,7 @@ std::vector<Segment> refineTimelineProbCrossing(const std::vector<Segment>& time
                                                 double minAdSeconds) {
     constexpr double kThreshold = 0.5;
     constexpr int kRadius = 10;
-    constexpr double kMaxBoundaryShiftSeconds = 3.0;
+    constexpr double kMaxBoundaryShiftSeconds = 0.5;
 
     const auto probSmoothed = computeConsensusProbabilities(windows, 3);
 

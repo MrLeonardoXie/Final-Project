@@ -56162,7 +56162,7 @@
     },
     {
       "label" : "content",
-      "end" : 1096,
+      "end" : 1093.5,
       "confidence" : 1,
       "start" : 292
     },
@@ -56170,7 +56170,7 @@
       "label" : "ad",
       "end" : 1143,
       "confidence" : 0.63150489661051989,
-      "start" : 1096
+      "start" : 1093.5
     },
     {
       "label" : "content",
@@ -56180,7 +56180,7 @@
     },
     {
       "label" : "ad",
-      "end" : 1689,
+      "end" : 1691.5,
       "confidence" : 0.62872138759571505,
       "start" : 1630
     },
@@ -56188,7 +56188,7 @@
       "label" : "content",
       "end" : 1935.971,
       "confidence" : 1,
-      "start" : 1689
+      "start" : 1691.5
     }
   ],
   "window_seconds" : 1,

@@ -52989,21 +52989,21 @@
   "segments" : [
     {
       "label" : "content",
-      "end" : 419,
+      "end" : 416.5,
       "confidence" : 1,
       "start" : 0
     },
     {
       "label" : "ad",
-      "end" : 483.52451112613016,
+      "end" : 482.5,
       "confidence" : 0.62009245036493132,
-      "start" : 419
+      "start" : 416.5
     },
     {
       "label" : "content",
       "end" : 848.171493215954,
       "confidence" : 1,
-      "start" : 483.52451112613016
+      "start" : 482.5
     },
     {
       "label" : "ad",
@@ -53013,21 +53013,21 @@
     },
     {
       "label" : "content",
-      "end" : 1446.1930716140384,
+      "end" : 1445.5,
       "confidence" : 1,
       "start" : 939
     },
     {
       "label" : "ad",
-      "end" : 1477.6294639029381,
+      "end" : 1478.5,
       "confidence" : 0.6068916213032578,
-      "start" : 1446.1930716140384
+      "start" : 1445.5
     },
     {
       "label" : "content",
       "end" : 1826.6569999999999,
       "confidence" : 1,
-      "start" : 1477.6294639029381
+      "start" : 1478.5
     }
   ],
   "window_seconds" : 1,

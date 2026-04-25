@@ -42341,21 +42341,21 @@
     },
     {
       "label" : "content",
-      "end" : 1089,
+      "end" : 1086.5,
       "confidence" : 1,
       "start" : 656
     },
     {
       "label" : "ad",
-      "end" : 1116,
+      "end" : 1118.5,
       "confidence" : 0.58806826032317494,
-      "start" : 1089
+      "start" : 1086.5
     },
     {
       "label" : "content",
       "end" : 1458.6030000000001,
       "confidence" : 1,
-      "start" : 1116
+      "start" : 1118.5
     }
   ],
   "window_seconds" : 1,

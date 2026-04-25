@@ -39185,39 +39185,39 @@
   "segments" : [
     {
       "label" : "content",
-      "end" : 270.18622500679874,
+      "end" : 269.5,
       "confidence" : 1,
       "start" : 0
     },
     {
       "label" : "ad",
-      "end" : 329.91757929190561,
+      "end" : 330.5,
       "confidence" : 0.61752938431769278,
-      "start" : 270.18622500679874
+      "start" : 269.5
     },
     {
       "label" : "content",
-      "end" : 669,
+      "end" : 666.5,
       "confidence" : 1,
-      "start" : 329.91757929190561
+      "start" : 330.5
     },
     {
       "label" : "ad",
-      "end" : 705,
+      "end" : 707.5,
       "confidence" : 0.6403602150542842,
-      "start" : 669
+      "start" : 666.5
     },
     {
       "label" : "content",
-      "end" : 1128,
+      "end" : 1125.5,
       "confidence" : 1,
-      "start" : 705
+      "start" : 707.5
     },
     {
       "label" : "ad",
       "end" : 1172,
       "confidence" : 0.60781136287082638,
-      "start" : 1128
+      "start" : 1125.5
     },
     {
       "label" : "content",

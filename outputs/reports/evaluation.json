@@ -1,65 +1,65 @@
 {
   "per_video" : [
     {
-      "recall" : 0.949438202247191,
-      "f1" : 0.9467787114845938,
-      "ad_duration_error_seconds" : 0.2760000000000673,
-      "ad_iou" : 0.89782059716062257,
-      "precision" : 0.94413407821229045,
+      "recall" : 0.9550561797752809,
+      "f1" : 0.93922651933701662,
+      "ad_duration_error_seconds" : 5.2760000000000673,
+      "ad_iou" : 0.88803697746685639,
+      "precision" : 0.92391304347826086,
       "video_id" : "test_001",
-      "accuracy" : 0.98697738176833449,
-      "average_boundary_error_seconds" : 3.2099999999999915
+      "accuracy" : 0.98492117888965047,
+      "average_boundary_error_seconds" : 3.5849999999999915
     },
     {
-      "recall" : 0.85999999999999999,
-      "f1" : 0.8896551724137931,
-      "ad_duration_error_seconds" : 10.524645714893211,
-      "ad_iou" : 0.80836598619190958,
-      "precision" : 0.92142857142857137,
+      "recall" : 0.89333333333333331,
+      "f1" : 0.89632107023411378,
+      "ad_duration_error_seconds" : 1.7560000000000855,
+      "ad_iou" : 0.82675104711241587,
+      "precision" : 0.89932885906040272,
       "video_id" : "test_002",
-      "accuracy" : 0.97631384159881573,
-      "average_boundary_error_seconds" : 5.1216992835492663
+      "accuracy" : 0.97705403404885272,
+      "average_boundary_error_seconds" : 4.7223333333333244
     },
     {
-      "recall" : 0.93010752688172038,
-      "f1" : 0.92513368983957223,
-      "ad_duration_error_seconds" : 0.79841019907570399,
-      "ad_iou" : 0.86407504170673788,
-      "precision" : 0.92021276595744683,
+      "recall" : 0.94623655913978499,
+      "f1" : 0.93617021276595747,
+      "ad_duration_error_seconds" : 3.8375067840458428,
+      "ad_iou" : 0.87452369610174197,
+      "precision" : 0.9263157894736842,
       "video_id" : "test_003",
-      "accuracy" : 0.98467432950191569,
-      "average_boundary_error_seconds" : 4.5304114708512673
+      "accuracy" : 0.98686371100164205,
+      "average_boundary_error_seconds" : 4.1927488693256594
     },
     {
-      "recall" : 0.9779411764705882,
-      "f1" : 0.96376811594202905,
-      "ad_duration_error_seconds" : 4.0719999999999459,
-      "ad_iou" : 0.92392918650945743,
-      "precision" : 0.94999999999999996,
+      "recall" : 0.99264705882352944,
+      "f1" : 0.96085409252669052,
+      "ad_duration_error_seconds" : 9.0719999999999459,
+      "ad_iou" : 0.92523249199898483,
+      "precision" : 0.93103448275862066,
       "video_id" : "test_004",
-      "accuracy" : 0.9948347107438017,
+      "accuracy" : 0.99431818181818177,
       "average_boundary_error_seconds" : 1.8183333333333564
     },
     {
-      "recall" : 0.94285714285714284,
-      "f1" : 0.90410958904109595,
+      "recall" : 0.97142857142857142,
+      "f1" : 0.93150684931506844,
       "ad_duration_error_seconds" : 8.7670000000001096,
-      "ad_iou" : 0.82577013083271655,
-      "precision" : 0.86842105263157898,
+      "ad_iou" : 0.8837525025562587,
+      "precision" : 0.89473684210526316,
       "video_id" : "test_005",
-      "accuracy" : 0.98521126760563382,
-      "average_boundary_error_seconds" : 3.4868333333333132
+      "accuracy" : 0.98943661971830987,
+      "average_boundary_error_seconds" : 2.2548333333333423
     }
   ],
   "model_version" : "rich_centroid_multimodal_v5",
   "window_seconds" : 1,
   "summary" : {
-    "recall" : 0.93206880969132855,
-    "f1" : 0.92588905574421676,
-    "ad_duration_error_seconds" : 4.8876111827938074,
-    "ad_iou" : 0.8639921884802888,
-    "precision" : 0.9208392936459775,
-    "accuracy" : 0.98560230624370038,
-    "average_boundary_error_seconds" : 3.6334554842134388
+    "recall" : 0.95174034050009992,
+    "f1" : 0.93281574883576945,
+    "ad_duration_error_seconds" : 5.7417013568092106,
+    "ad_iou" : 0.87965934304725157,
+    "precision" : 0.91506580337524634,
+    "accuracy" : 0.98651874509532733,
+    "average_boundary_error_seconds" : 3.3146497738651348
   }
 }
