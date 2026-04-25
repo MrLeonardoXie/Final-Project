@@ -3,6 +3,7 @@
 import os
 import posixpath
 import sys
+from errno import EADDRINUSE
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -84,20 +85,36 @@ class RangeRequestHandler(SimpleHTTPRequestHandler):
         if hasattr(self, "range"):
             start, end = self.range
             remaining = end - start + 1
-            while remaining > 0:
-                chunk = source.read(min(64 * 1024, remaining))
-                if not chunk:
-                    break
-                outputfile.write(chunk)
-                remaining -= len(chunk)
-            del self.range
+            try:
+                while remaining > 0:
+                    chunk = source.read(min(64 * 1024, remaining))
+                    if not chunk:
+                        break
+                    outputfile.write(chunk)
+                    remaining -= len(chunk)
+            except (BrokenPipeError, ConnectionResetError):
+                # Browsers often cancel in-flight range requests when seeking.
+                # Treat that as a normal disconnect instead of logging a traceback.
+                pass
+            finally:
+                del self.range
             return
         super().copyfile(source, outputfile)
 
 
 def main():
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
-    server = ThreadingHTTPServer(("", port), RangeRequestHandler)
+    try:
+        server = ThreadingHTTPServer(("", port), RangeRequestHandler)
+    except OSError as exc:
+        if exc.errno != EADDRINUSE:
+            raise
+        print(
+            f"Port {port} is already in use. "
+            f"Stop the existing server or try: python3 serve_player.py {port + 1}",
+            file=sys.stderr,
+        )
+        raise SystemExit(1) from exc
     print(f"Serving with Range support at http://localhost:{port}/player/")
     server.serve_forever()
 
